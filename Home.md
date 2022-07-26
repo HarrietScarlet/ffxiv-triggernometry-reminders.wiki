@@ -1,9 +1,11 @@
 # 使用步骤
 
 1. 在 ACT 安装 Triggernometry 插件
+
 插件 -> 插件中心 -> Triggernometry (高级触发器）
 
 2. 安装完成后，选择 插件 -> Triggernometry
+
 选中本地触发器后，点击导入
 
  ![image](https://user-images.githubusercontent.com/15973397/181076539-a7142bce-0039-4c9e-90bb-f9dfb2eb8dae.png)
@@ -18,6 +20,8 @@
 ## 小警察 （ActionsReminder.xml）
 
 目前支持技能警察以及食物警察，后续会陆续添加。
+
+![image](https://user-images.githubusercontent.com/15973397/181081969-2f9daf33-65b4-4039-83dc-35e11948a13a.png)
 
 ### 技能警察:
 主要监控 DOT，当对应职业的 DOT 消失时，TTS 进行提醒。
