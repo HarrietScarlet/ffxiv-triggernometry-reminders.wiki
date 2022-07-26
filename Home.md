@@ -51,6 +51,8 @@
 
 ### 击杀数统计 & 神典石查看击杀数
 
+![image](https://user-images.githubusercontent.com/15973397/181082273-be0e7c80-f836-43b3-b6a4-d05f2b45c816.png)
+
 以情感动作欣赏神典石触发，必须勾选在消息栏显示文字提示。
 
 ![image](https://user-images.githubusercontent.com/15973397/181079565-91b376ae-89d9-4af2-b45e-9accda71d579.png)
