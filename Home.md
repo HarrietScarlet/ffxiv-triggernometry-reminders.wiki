@@ -58,3 +58,28 @@
 ![image](https://user-images.githubusercontent.com/15973397/181079565-91b376ae-89d9-4af2-b45e-9accda71d579.png)
 
 进入战场后，点击欣赏神典石，TTS 报当前击杀数。
+
+
+# FAQ
+
+## 如何在 github 下载xml?
+
+1. 在 code 列表点进需要下载的 xml
+
+2. 找到右上角的 raw
+![image](https://user-images.githubusercontent.com/15973397/185785057-a5cc3010-5011-4325-8b4e-55eab1531c0a.png)
+
+3. 右键点击，然后选择另存为
+
+
+## 触发后发现为何没有声音提醒？
+
+可能由以下原因导致
+
+1. ACT TTS 插件没有正确安装。
+
+2. 导入后本地 ACT 自动改变了选项。请在播报动作那里检查动作类型是否正确。
+
+![image](https://user-images.githubusercontent.com/15973397/185785211-6582d6f5-5552-4271-86c9-629d6e987463.png)
+
+点击 Test Action 可以检查 TTS 是否正确设置
